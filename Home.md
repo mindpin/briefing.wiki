@@ -55,6 +55,7 @@ task page 的 人员配置功能的UI
 buckets_demo 部署到演示平台
   4.1. 目前数据库访问慢，正在调整
   4.2. 部署在了 https://buckets-demo-fushang318.herokuapp.com/
+       需要根据这个演示做出下一步的组件化提取方法分析。
 
 task page 的 任务记录功能
   4.1. 还没有开始
