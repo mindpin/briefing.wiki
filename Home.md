@@ -12,12 +12,15 @@
 1. 今天会做的任务有
    task page 的 任务状态功能
    heroku + mongolab 部署 rails + mongodb 项目说明
+
 2. 近期计划有
    尝试用 Monit 监控 linode 服务器上的服务状态
    lily 的使用经验总结
+
 3. 今天的提交物
    task page 的 任务状态功能的部署
    heroku + mongolab 部署 rails + mongodb 项目说明文档
+
 4. 可以随时安排其他紧急任务  
 ```
 ### 下午
