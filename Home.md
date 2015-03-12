@@ -35,17 +35,22 @@
 提交范例：
 
 ```
-1 完成了以下任务
-  task page 的 人员配置功能的UI
-  buckets_demo 部署到演示平台
-2 会尝试解决 heroku 上 buckets_demo 数据库访问慢的问题
-3 没有
+1. 完成了以下任务
+   task page 的 人员配置功能的UI
+   buckets_demo 部署到演示平台
+
+2. 会尝试解决 heroku 上 buckets_demo 数据库访问慢的问题
+
+3. 没有
+
 task page 的 人员配置功能的UI
-  4.1 已经完成
-  4.2 稍后部署到 task.4ye.me
+  4.1. 已经完成
+  4.2. 稍后部署到 task.4ye.me
+
 buckets_demo 部署到演示平台
-  4.1 目前数据库访问慢，正在调整
-  4.2 部署在了 https://buckets-demo-fushang318.herokuapp.com/
+  4.1. 目前数据库访问慢，正在调整
+  4.2. 部署在了 https://buckets-demo-fushang318.herokuapp.com/
+
 task page 的 任务记录功能
-  4.1 还没有开始
+  4.1. 还没有开始
 ```
